@@ -11,16 +11,6 @@ Part 3 written submission: **[MASTPOE-Part3-WriteUp.docx](MASTPOE-Part3-WriteUp.
   <img src="screenshots/part3-menu.png" width="300" alt="Chef's Menu Manager showing menu statistics, search and course filter, and dish cards with edit and delete actions">
 </p>
 
-## How to run it (Expo Go)
-
-```bash
-npm install
-npx expo install @react-native-picker/picker
-npx expo start
-```
-
-Scan the QR code with **Expo Go** (phone and PC on the same Wi-Fi), or press `a` / `i` for an emulator.
-
 ## What Part 3 adds
 
 - **Manage dishes** – edit, update and delete any saved dish. Deleting asks for confirmation inside the card. Every change shows immediately.
