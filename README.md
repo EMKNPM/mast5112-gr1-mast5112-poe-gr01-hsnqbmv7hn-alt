@@ -29,19 +29,23 @@ Part 3 written submission: **[MASTPOE-Part3-WriteUp.docx](MASTPOE-Part3-WriteUp.
 - `screenshots/` – app screenshots
 - `MASTPOE-Part3-WriteUp.docx` – Part 3 written submission
 
+## AI DECLARATION 
+
+- AS u can see i have codebuff tagged here it helped me with the commiting and also the reviewing of my code too u can look thru there 
+
 ## References
 
-1. Expo (2026) *Expo SDK 57 documentation*. Available at: https://docs.expo.dev/versions/v57.0.0/ (Accessed: 17 November 2026).
-2. Expo (2026) *Start developing*. Available at: https://docs.expo.dev/get-started/start-developing/ (Accessed: 17 November 2026).
-3. Meta Open Source (2026) *FlatList – React Native*. Available at: https://reactnative.dev/docs/flatlist (Accessed: 17 November 2026).
-4. Meta Open Source (2026) *TextInput – React Native*. Available at: https://reactnative.dev/docs/textinput (Accessed: 17 November 2026).
+1. Expo (2026) *Expo SDK 57 documentation*. Available at: https://docs.expo.dev/versions/v57.0.0/ (Accessed: 10 November 2026).
+2. Expo (2026) *Start developing*. Available at: https://docs.expo.dev/get-started/start-developing/ (Accessed: 13 November 2026).
+3. Meta Open Source (2026) *FlatList – React Native*. Available at: https://reactnative.dev/docs/flatlist (Accessed: 14 November 2026).
+4. Meta Open Source (2026) *TextInput – React Native*. Available at: https://reactnative.dev/docs/textinput (Accessed: 11 November 2026).
 5. Meta Open Source (2026) *KeyboardAvoidingView – React Native*. Available at: https://reactnative.dev/docs/keyboardavoidingview (Accessed: 17 November 2026).
-6. Meta Open Source (2026) *StyleSheet – React Native*. Available at: https://reactnative.dev/docs/stylesheet (Accessed: 17 November 2026).
-7. Meta Open Source (2026) *TouchableOpacity – React Native*. Available at: https://reactnative.dev/docs/touchableopacity (Accessed: 17 November 2026).
+6. Meta Open Source (2026) *StyleSheet – React Native*. Available at: https://reactnative.dev/docs/stylesheet (Accessed: 11 November 2026).
+7. Meta Open Source (2026) *TouchableOpacity – React Native*. Available at: https://reactnative.dev/docs/touchableopacity (Accessed: 16 November 2026).
 8. react-native-picker (2026) *@react-native-picker/picker* [Source code]. Available at: https://github.com/react-native-picker/picker (Accessed: 17 November 2026).
-9. React (2026) *useState*. Available at: https://react.dev/reference/react/useState (Accessed: 17 November 2026).
-10. MDN Web Docs (2026) *Number.prototype.toFixed()*. Available at: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed (Accessed: 17 November 2026).
-11. MDN Web Docs (2026) *Array.prototype.filter()*. Available at: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter (Accessed: 17 November 2026).
+9. React (2026) *useState*. Available at: https://react.dev/reference/react/useState (Accessed: 13 November 2026).
+10. MDN Web Docs (2026) *Number.prototype.toFixed()*. Available at: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed (Accessed: 11 November 2026).
+11. MDN Web Docs (2026) *Array.prototype.filter()*. Available at: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter (Accessed: 12 November 2026).
 
 ## Author
 
